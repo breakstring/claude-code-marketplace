@@ -1,0 +1,18 @@
+{
+  "name": "claude-code-marketplace",
+  "description": "Kenn's CC marketplace",
+  "owner": {
+    "name": "Kenn Zhang",
+    "email": "gospam@hotmail.com"
+  },
+  "plugins": [
+    {
+      "name": "code-helper",
+      "source": "./code-helper",
+      "description": "Code development helper with Codex CLI integration for automated code review",
+      "version": "1.0.0",
+      "tags": ["code-review", "codex", "development", "quality"]
+    }
+  ]
+}
+

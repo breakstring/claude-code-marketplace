@@ -1,0 +1,22 @@
+{
+  "name": "code-helper",
+  "description": "A comprehensive code development helper that integrates Codex CLI for automated code review and analysis",
+  "version": "1.0.0",
+  "author": {
+    "name": "Kenn Zhang",
+    "email": "gospam@hotmail.com"
+  },
+  "homepage": "https://github.com/breakstring/claude-code-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "code-review",
+    "codex",
+    "static-analysis",
+    "quality-assurance"
+  ],
+  "dependencies": {
+    "codex-cli": "Required for code review functionality"
+  },
+  "readme": "README.md"
+}
+
